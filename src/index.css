@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Europa Grotesk";
+  src: url("/Europa%20Grotesk%20SH%20DemBol.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Valencia Serial";
+  src: url("/valencia-serial-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --c-canvas: 251 245 243;
+  --c-card: 251 245 243;
+  --c-ink: 15 14 14;
+  --c-paper: 251 245 243;
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--c-canvas));
+  color: rgb(var(--c-ink));
+  font-family: "Europa Grotesk", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #fac30f;
+  color: #0f0e0e;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-serif {
+  font-family: "Valencia Serial", Georgia, serif;
+}

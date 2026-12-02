@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: aula-ud3
+    container_name: aula-ud3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-8088}:80"
