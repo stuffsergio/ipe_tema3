@@ -6,3 +6,9 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:${PORT:-8088}:80"
+    networks:
+      - proxy-net
+
+networks:
+  proxy-net:
+    external: true
